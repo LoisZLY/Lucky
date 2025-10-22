@@ -1,0 +1,57 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Energy Guide</title>
+  <!-- Calligraphy-friendly and serif fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Serif:wght@400;700&family=Noto+Serif+SC:wght@400;700&family=ZCOOL+XiaoWei&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/static/style.css">
+  </head>
+  <body>
+    <div class="container">
+      <header class="header">
+        <h1>Energy Guide</h1>
+        <div class="lead">A small, Eastern-mystic prompt to steady the day's motion<span class="seal">印</span></div>
+        <img src="/static/ornament.svg" class="ornament" alt="ornament" aria-hidden="true">
+        <div style="margin-top:0.5rem">
+          <button id="langToggle" type="button" style="background:transparent;border:0;color:var(--accent);font-weight:600;cursor:pointer">中文</button>
+        </div>
+        <div class="lead" id="chineseSubtitle" style="margin-top:0.25rem;color:var(--accent);display:none">静心一刻，天人合一的温柔指引</div>
+      </header>
+
+      <div class="card">
+        <form action="/guide" method="post">
+          <label class="label-en">Mood keyword (required):
+            <input id="mood" name="mood" placeholder="e.g. calm, anxious" required>
+          </label>
+          <label class="label-zh" style="display:none">心情关键词（必填）：
+            <input id="mood_zh" name="mood_zh" placeholder="例如: 平静, 焦虑">
+          </label>
+
+          <div class="row">
+            <div class="col">
+              <label>Date (YYYY-MM-DD):
+                <input type="date" name="date" value="{{ today }}">
+              </label>
+            </div>
+            <div class="col">
+              <label>Weather (optional):
+                <input name="weather" placeholder="clear, rain, snowy...">
+              </label>
+            </div>
+          </div>
+
+          <label>Name (optional):
+            <input name="name" placeholder="Mei">
+          </label>
+
+          <p><button type="submit">Get my guide</button></p>
+        </form>
+        <script src="/static/main.js"></script>
+      </div>
+
+      <div class="footer">Created with quiet intention — output is poetic and for reflection</div>
+    </div>
+  </body>
+</html>

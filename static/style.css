@@ -1,0 +1,66 @@
+/* Elegant, minimal responsive styles for Energy Guide */
+:root{
+  --bg1:#fbf8f3; /* paper warm */
+  --bg2:#f2ebe2; /* gentle shadow */
+  --card:#fffdf9;
+  --accent:#b3532b; /* cinnabar/ochre tone */
+  --gold:#c99a4b; /* subtle gold */
+  --muted:#6b6b6b;
+  --seal:#b02a2a; /* red seal */
+  --radius:14px;
+}
+html,body{height:100%;margin:0}
+body{
+  /* Prefer a calligraphic-friendly Chinese font when available */
+  font-family: 'ZCOOL XiaoWei', 'Noto Serif SC', 'Noto Serif', 'PingFang SC', Georgia, serif;
+  background: linear-gradient(180deg,var(--bg1),var(--bg2));
+  color:#222;
+  -webkit-font-smoothing:antialiased;
+  -moz-osx-font-smoothing:grayscale;
+  /* subtle paper texture using CSS gradients */
+  background-image: radial-gradient(rgba(0,0,0,0.02) 1px, transparent 1px), var(--paper-bg, none);
+  background-size: 18px 18px, auto;
+}
+.container{
+  max-width:880px;margin:3rem auto;padding:1rem;
+}
+.header{
+  text-align:center;margin-bottom:1.25rem;color:var(--accent)
+}
+h1{font-size:1.8rem;margin:0 0 .25rem}
+.header h1{font-family:'ZCOOL XiaoWei','Noto Serif SC','Noto Serif',Georgia,serif;letter-spacing:0.6px}
+.lead{color:var(--muted);font-size:0.95rem}
+.card{
+  background:linear-gradient(180deg, rgba(255,255,255,0.9), var(--card));
+  border-radius:var(--radius);
+  box-shadow:0 10px 40px rgba(27,26,25,0.08);
+  padding:1.5rem;margin-top:1rem;
+  border:1px solid rgba(180,160,130,0.08);
+}
+form label{display:block;margin-bottom:0.75rem}
+input[type="text"],input[type="date"],input[name="mood"]{
+  width:100%;padding:0.6rem 0.75rem;border-radius:8px;border:1px solid #e6e0d8;font-size:1rem;box-sizing:border-box;
+}
+.row{display:flex;gap:0.75rem}
+.row .col{flex:1}
+@media (max-width:640px){
+  .row{flex-direction:column}
+}
+button{background:var(--accent);color:#fff;border:0;padding:0.6rem 1rem;border-radius:10px;font-weight:600;cursor:pointer}
+button:hover{opacity:0.95}
+.guide{white-space:pre-wrap;font-size:1.05rem;line-height:1.6;color:#222}
+.footer{margin-top:1rem;text-align:center;color:var(--muted);font-size:0.9rem}
+a{color:var(--accent);text-decoration:none}
+a:hover{text-decoration:underline}
+
+/* Decorative ornament in header */
+.ornament{display:block;margin:0.5rem auto 0.5rem;height:34px;opacity:0.95}
+
+/* Small red seal style */
+.seal{display:inline-block;background:var(--seal);color:#fff;padding:0.25rem 0.45rem;border-radius:4px;font-weight:700;font-size:0.9rem;margin-left:0.6rem}
+
+/* Make inputs feel like rice paper */
+input[type="text"],input[type="date"],input[name="mood"]{
+  background:linear-gradient(180deg, rgba(250,247,242,0.8), rgba(255,255,255,0.85));
+  border:1px solid rgba(200,180,150,0.18);
+}

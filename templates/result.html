@@ -1,0 +1,25 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Your Energy Guide</title>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Serif:wght@400;700&family=Noto+Serif+SC:wght@400;700&family=ZCOOL+XiaoWei&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/static/style.css">
+  </head>
+  <body>
+    <div class="container">
+      <header class="header">
+        <h1>Your Energy Guide <span class="seal">印</span></h1>
+        <img src="/static/ornament.svg" class="ornament" alt="ornament" aria-hidden="true">
+      </header>
+
+      <div class="card">
+        <div class="guide">{{ guide }}</div>
+        <p style="margin-top:1rem"><a href="/">← Edit and try again</a></p>
+      </div>
+
+      <div class="footer">May this small note steady your steps.</div>
+    </div>
+  </body>
+</html>
