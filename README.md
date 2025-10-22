@@ -1,3 +1,7 @@
+
+
+https://github.com/user-attachments/assets/bd474d38-cb95-4222-aec2-46bec8fc5204
+
 # Energy Guide — Eastern-mystic Poetic CLI
 
 A small CLI script that generates a poetic "energy guide" in English, using a mood keyword, date, and optional weather/name to produce a short, Eastern-mysticism–styled encouragement.
